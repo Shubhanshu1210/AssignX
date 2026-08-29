@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Development Page</title>
+
+    <link href={% static 'assets1/vendor1/bootstrap/css/bootstrap.min.css' %} rel="stylesheet">
+
+    <link rel="stylesheet" href={% static 'assets1/css/fontawesome.css' %}>
+    <link rel="stylesheet" href={% static 'assets1/css/templatemo-liberty-market.css' %}>
+    <link rel="stylesheet" href={% static 'assets1/css/owl.css' %}>
+    <link rel="stylesheet" href={% static 'assets1/css/animate.css' %}>
+    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+
+
+    <style>
+        body {
+            background-color: #f0f0f0; /* Background color */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            flex-direction: column;
+        }
+
+        .gif-container {
+            text-align: center;
+        }
+
+        .gif-container img {
+            max-width: 75%;
+            height: auto;
+        }
+
+        .text {
+            margin-top: 20px;
+            font-size: 24px;
+            fonr
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gif-container">
+        <!-- Replace with your GIF source -->
+        <img src={% static 'assets1/images/anime.gif' %} alt="">
+        <div class="text">
+            This Page is currently in development mode.......
+        </div>
+    </div>
+
+</body>
+</html>
